@@ -1,8 +1,10 @@
 # 👨🏻‍💻 Ethan Trent
 
-**`AI Product Manager | Conversational AI & Agentic Systems`**
+**`AI Product Manager`**
 
-I'm an AI Product Manager shipping trustworthy AI products in regulated environments — currently a Digital Product Manager on **Charles Schwab's** Conversational AI team, and an AI Fellow with **Cornell Tech x Break Through Tech**, earning a Machine Learning Certificate. I'm a BYU-Idaho Computer Science graduate with hands-on experience shipping agentic AI, audit automation, and campus support systems. Outside of work, I'm a fitness enthusiast who enjoys lifting and learning about exercise, nutrition, and overall wellness.
+I'm an Product Manager shipping products — currently a Digital Product Manager on **Charles Schwab's** Conversational AI team, and an AI Fellow with **Cornell Tech x Break Through Tech**, earning a Machine Learning Certificate. 
+
+I'm a BYU-Idaho Computer Science graduate with hands-on experience shipping agentic AI, audit automation, and campus support systems. Outside of work, I'm a fitness enthusiast who enjoys lifting and learning about exercise, nutrition, and overall wellness.
 
 ---
 
@@ -17,16 +19,11 @@ I'm an AI Product Manager shipping trustworthy AI products in regulated environm
 - **U²** – Unified Utility Billing and Property Management SaaS. Co-built product live on AWS, targeting a $340M SOM.
 - **IBC Marketplace** – e-Commerce platform to host BYU-I's Integrated Business Core program and assist students in product sales.
 - **BYU-I Support Agent** – RAG-based campus support agent serving 20,000+ students, now in institutional beta.
-- **Connect Four: RL** - Deep Q-Network agent to learn and play "Connect Four."
 - **Portfolio**: [https://ethantrent.github.io/](https://ethantrent.github.io/)
 
 ### 👥 Leadership & Initiatives
 
-- **Coding Interviews Society** – Founder and former President. Helped over 40+ active students prepare for technical interviews and increase internship placement rate.
-
-### 📊 Stats
-
-![Ethan's GitHub stats](https://github-readme-stats.vercel.app/api?username=ethantrent&show_icons=true&theme=gruvbox)
+- **Coding Interviews Society** – Founder and former President. Helped over 40+ active students prepare for technical interviews and increase the internship placement rate.
 
 ### Let's Connect! 📫
 
