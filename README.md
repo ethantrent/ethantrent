@@ -2,7 +2,7 @@
 
 **`AI Product Manager`**
 
-I'm an Product Manager shipping products — currently a Digital Product Manager on **Charles Schwab's** Conversational AI team, and an AI Fellow with **Cornell Tech x Break Through Tech**, earning a Machine Learning Certificate. 
+I'm a Product Manager shipping products — currently a Digital Product Manager on **Charles Schwab's** Conversational AI team, and an AI Fellow with **Cornell Tech x Break Through Tech**, earning a Machine Learning Certificate. 
 
 I'm a BYU-Idaho Computer Science graduate with hands-on experience shipping agentic AI, audit automation, and campus support systems. Outside of work, I'm a fitness enthusiast who enjoys lifting and learning about exercise, nutrition, and overall wellness.
 
