@@ -1,33 +1,31 @@
-# 👨🏻‍💻 Ethan Trent
+# I'm Ethan Trent.
 
-**`AI Product Manager`**
+I work on **Assistants & Search at Charles Schwab** as a Specialist, Digital Product Management. I'm based in Dallas and have been in this role since June 2026.
 
-I'm a Product Manager shipping products — currently a Digital Product Manager on **Charles Schwab's** Conversational AI team, and an AI Fellow with **Cornell Tech x Break Through Tech**, earning a Machine Learning Certificate. 
+My focus is technical AI product work: assistants, search, and developer platforms. I'm also an **AI Fellow with Cornell Tech × Break Through Tech** and have received the **Machine Learning Foundations certificate**.
 
-I'm a Computer Science graduate with hands-on experience shipping agentic AI, audit automation, and campus support systems. Outside of work, I'm a fitness enthusiast who enjoys lifting and learning about exercise, nutrition, and overall wellness.
+I came to product management through programming and software engineering. I originally thought I'd go into physical therapy; an introductory programming class changed my plans. I'm still interested in fitness, exercise, and nutrition.
 
----
+[Portfolio](https://ethantrent.github.io/) · [LinkedIn](https://www.linkedin.com/in/ethantrent/) · [ethanjotrent@gmail.com](mailto:ethanjotrent@gmail.com)
 
-### 🧰 Languages and Tools
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" /><img align="left" alt="Pandas" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original-wordmark.svg" /><img align="left" alt="NumPy" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" /><img align="left" alt="Scikit-Learn" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" /><img align="left" alt="TensorFlow" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" /><img align="left" alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" /><img align="left" alt="AWS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" /><img align="left" alt="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" /><img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /><img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" /><img align="left" alt="NodeJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" /><img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" /><img align="left" alt="PostgreSQL" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" /><br />
+## Some of my work
 
----
+These links lead to portfolio case studies. Source repositories for this work are not publicly available.
 
-### 📚 Projects
+- **[BYU–I Support Agent](https://ethantrent.github.io/projects/byui-chatbot/)** — I was the sole developer of the prototype and authored its requirements, intent categories, conversation flows, and escalation logic. The university adapted my prototype, refined it, and connected it to the byui.edu site. Institutional integration and operation involved others; usage is not reported here. The institutional beta requires a campus login.
+- **[U2 at MadisonTek](https://ethantrent.github.io/projects/u2/)** — I was the sole developer of a property-management and utility-billing product and worked directly with MadisonTek's founder on requirements.
+- **[AuditAI](https://ethantrent.github.io/projects/auditai/)** — I helped take six internal AI agents from discovery into operational use, coordinating with the Audit team and supporting rollout. This was a team effort.
+- **[Coding Interviews club](https://ethantrent.github.io/projects/coding-interviews/)** — I founded the club at BYU–Idaho, organized workshops, and revised the curriculum with participants over two semesters.
 
-- **AuditAI** – Led discovery and rollout of six internal agentic AI assistants for a global nonprofit's audit function, cutting manual labor ~50% on scoped tasks.
-- **U²** – Unified Utility Billing and Property Management SaaS. Co-built product live on AWS, targeting a $340M SOM.
-- **IBC Marketplace** – e-Commerce platform to host BYU-I's Integrated Business Core program and assist students in product sales.
-- **BYU-I Support Agent** – RAG-based campus support agent serving 20,000+ students, now in institutional beta.
-- **Portfolio**: [https://ethantrent.github.io/](https://ethantrent.github.io/)
+## Public repositories
 
-### 👥 Leadership & Initiatives
+You'll find application projects such as [Cravyr](https://github.com/ethantrent/cravyr) and [ProfScore](https://github.com/ethantrent/ProfScore), alongside earlier programming and machine-learning exercises. The exercises are learning material.
 
-- **Coding Interviews Society** – Founder and former President. Helped over 40+ active students prepare for technical interviews and increase the internship placement rate.
+My AI Studio team's [Swytch project](https://github.com/Break-Through-Tech/Swytch-2C-predicting-job-satisfaction-from-person-job-fit) explores whether person-job fit can help predict job satisfaction. The repository currently contains the challenge brief and starter materials.
 
-### Let's Connect! 📫
+## Tools in my projects and learning
 
-- Email: [ethanjotrent@gmail.com](mailto:ethanjotrent@gmail.com)
-- LinkedIn: [https://www.linkedin.com/in/ethantrent/](https://www.linkedin.com/in/ethantrent/)
+- **Application work:** TypeScript, JavaScript, React, Git.
+- **AI and data practice:** Python, pandas, NumPy, scikit-learn, Jupyter notebooks.
 
-Feel free to explore my repositories, and don't hesitate to reach out.
+I'm continuing to learn about AI assistants, search, evaluation, and how to make software easier for people to understand and use.
