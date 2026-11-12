@@ -1,6 +1,6 @@
 # I'm Ethan Trent.
 
-I work on **Assistants & Search at Charles Schwab**, based in Dallas. I came to product management through programming and software engineering. I'm interested in AI products, assistant and search quality, and how to evaluate whether what we build is useful and reliable.
+I work in **Product on Assistants & Search at Charles Schwab**, based in the Dallas area. My background is in software engineering, and I'm interested in how AI and emerging technology can improve the way people and organizations work. I'm especially drawn to **AI strategy, technology enablement, organizational transformation, and strategic program leadership**—connecting technical innovation with cross-functional collaboration, practical implementation, and measurable results. I also enjoy prototyping and evaluating useful, reliable AI experiences.
 
 [Portfolio](https://ethantrent.github.io/) · [LinkedIn](https://www.linkedin.com/in/ethantrent/) · [ethanjotrent@gmail.com](mailto:ethanjotrent@gmail.com)
 
