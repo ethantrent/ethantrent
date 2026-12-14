@@ -2,7 +2,7 @@
 
 **Product Management · Applied AI · Business Innovation**
 
-I work in digital product management on Assistants & Search at Charles Schwab. I came to product through software engineering. I like taking a problem someone describes, building something they can try, and using their feedback to decide what to change.
+I work in product management on Assistants & Search at Charles Schwab. I came to product through software engineering. I like taking a problem someone describes, building something they can try, and using their feedback to decide what to change.
 
 [Portfolio](https://ethantrent.github.io/) · [LinkedIn](https://www.linkedin.com/in/ethantrent/)
 
